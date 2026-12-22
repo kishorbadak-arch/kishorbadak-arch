@@ -1,6 +1,6 @@
 # Hi, I'm Kishor Badak 👋
 
-**Python · Data Engineering · AWS · PySpark**
+**Python · AWS · PySpark**
 
 I build dependable data pipelines and cloud workflows, with a focus on incremental ingestion, data quality, and analytics. I’m an engineering graduate with hands-on data engineering internship experience.
 
